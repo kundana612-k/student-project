@@ -1,0 +1,4 @@
+kundana,001,80
+chandana,173,70
+priya,002,80
+madhav,003,80
